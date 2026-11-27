@@ -21,6 +21,8 @@ We're building the protocol that lets experts and teams offer their know-how as 
 
 [Explore Workbench][workbench-link] · [Read the current guides][docs-link] · [Official names and links][brand-link]
 
+**Comparisons & Benchmarks:** [AI Workbench Comparison][comparison-link] · [2026 Desktop Workspaces][workspaces-link] · [Codex + Claude 5-Task Blind Study][experiment-link]
+
 Ghast Protocol is in development. The repositories below are open-source projects in the Ghast ecosystem, each usable on its own.
 
 ### ⭐️ Our Projects
@@ -121,3 +123,6 @@ Per-repository. Anamnesis is Apache-2.0; see individual repositories for the res
 [workbench-link]: https://ghast.trapezohe.ai/workbench
 [docs-link]: https://doc.trapezohe.ai/
 [brand-link]: https://ghast.trapezohe.ai/brand
+[comparison-link]: https://ghast.trapezohe.ai/ai-workbench-comparison
+[workspaces-link]: https://ghast.trapezohe.ai/best-desktop-ai-agent-workspace
+[experiment-link]: https://ghast.trapezohe.ai/codex-and-claude-code-review-experiment
